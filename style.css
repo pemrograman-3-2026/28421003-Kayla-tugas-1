@@ -1,0 +1,228 @@
+/* 1. SETUP FONT & DASAR */
+@import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Quicksand', sans-serif;
+}
+
+:root {
+    --hijau-pastel-soft: #DAEAD4; 
+    --hijau-pastel-bold: #B2D8B2; 
+    --ivory: #FFFFF0;            
+    --text-color: #4A5D4A;       /* Warna hijau tua untuk teks & border foto */
+    --putih-bersih: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--ivory);
+    color: var(--text-color);
+}
+
+/* 2. NAVBAR */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: var(--putih-bersih);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+nav .logo {
+    font-size: 20px;
+    font-weight: 700;
+    color: var(--text-color);
+}
+
+nav .logo span {
+    color: var(--hijau-pastel-bold);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--text-color);
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: var(--hijau-pastel-bold);
+}
+
+/* 3. HERO SECTION */
+.hero {
+    height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: var(--ivory);
+}
+
+.hero-container {
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    max-width: 1100px;
+}
+
+.profile-pic img {
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 12px solid var(--text-color); 
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.hero-text h1 {
+    font-size: 2.8rem;
+    line-height: 1.2;
+}
+
+.hero-text h1 span {
+    color: var(--text-color);
+    font-weight: 700;
+}
+
+.hero-text .subtitle {
+    font-size: 1.1rem;
+    margin-top: 10px;
+    color: var(--text-color);
+}
+
+.hero-text .community {
+    font-size: 1rem;
+    margin-top: 5px;
+    opacity: 0.9;
+}
+
+.hero-text .description {
+    margin-top: 15px;
+    font-size: 0.95rem;
+    max-width: 550px;
+    line-height: 1.6;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 28px;
+    background: var(--hijau-pastel-bold);
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 600;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(178, 216, 178, 0.4);
+}
+
+.btn:hover {
+    transform: scale(1.05);
+    background: #96C496;
+}
+
+/* 4. SECTION WARNA SELANG-SELING */
+section {
+    padding: 100px 10%;
+}
+
+section:nth-child(even) {
+    background-color: var(--hijau-pastel-soft);
+}
+
+section:nth-child(odd) {
+    background-color: var(--ivory);
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+/* 5. ABOUT ME */
+.about-text {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+    font-size: 1.1rem;
+}
+
+/* 6. SKILLS GRID */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    background: var(--putih-bersih);
+    padding: 30px;
+    text-align: center;
+    border-radius: 20px;
+    font-weight: 600;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    border: 1px solid rgba(0,0,0,0.05);
+}
+
+.skill-card:hover {
+    transform: translateY(-10px) rotate(2deg);
+    background: var(--hijau-pastel-bold);
+    color: white;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* 7. PROJECT LIST */
+.project-list {
+    display: grid;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.item {
+    background: var(--putih-bersih);
+    padding: 25px;
+    border-radius: 20px;
+    border: 2px solid var(--hijau-pastel-bold); 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.03);
+    transition: 0.3s;
+}
+
+.item:hover {
+    transform: scale(1.02);
+}
+
+.item h3 {
+    color: #799379; 
+    margin-bottom: 5px;
+}
+
+/* 8. FOOTER */
+footer {
+    text-align: center;
+    padding: 50px;
+    background: var(--text-color);
+    color: var(--ivory);
+}
